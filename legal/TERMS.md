@@ -6,8 +6,7 @@ These terms govern your use of the Cone Discord application ("Cone", "the bot",
 "the service"). By adding Cone to a server, or by using its commands, you agree
 to them. If you do not agree, remove the bot and stop using it.
 
-Contact: **[YOUR CONTACT EMAIL]**
-Support server: **[YOUR SUPPORT SERVER INVITE]**
+Support server: **[SUPPORT SERVER INVITE](https://discord.gg/MrxeFRBSbC)**
 
 ---
 
