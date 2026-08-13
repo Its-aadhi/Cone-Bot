@@ -140,12 +140,10 @@ constitutes acceptance of the revised terms.
 
 ## 11. Governing law
 
-These terms are governed by the laws of **[YOUR COUNTRY / JURISDICTION]**,
+These terms are governed by the laws of **CANADA**,
 without regard to conflict-of-law provisions.
 
 ---
 
 ## 12. Contact
-
-- **Email:** [YOUR CONTACT EMAIL]
-- **Support server:** [YOUR SUPPORT SERVER INVITE]
+- **Support server:** [SUPPORT SERVER INVITE](https://discord.gg/MrxeFRBSbC)
