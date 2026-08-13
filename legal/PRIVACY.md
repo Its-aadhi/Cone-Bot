@@ -5,8 +5,7 @@
 This policy explains what data the Cone Discord application ("Cone", "the bot",
 "we") collects, why, and how to have it removed.
 
-Contact: **[YOUR CONTACT EMAIL]**
-Support server: **[YOUR SUPPORT SERVER INVITE]**
+Support server: **[SUPPORT SERVER INVITE](https://discord.gg/MrxeFRBSbC)**
 
 ---
 
@@ -175,5 +174,4 @@ change constitutes acceptance.
 
 Questions, deletion requests, or complaints:
 
-- **Email:** [YOUR CONTACT EMAIL]
-- **Support server:** [YOUR SUPPORT SERVER INVITE]
+- **Support server:** [SUPPORT SERVER INVITE](https://discord.gg/MrxeFRBSbC)
